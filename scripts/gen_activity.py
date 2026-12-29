@@ -11,12 +11,12 @@ GLYPHS = {'0': (69.2, 'M34.6 1C53.9 1 65.1 -12.8 65.1 -36.3C65.1 -59.8 53.8 -73.
 
 
 # ---- palette (matches the rest of the profile) ------------------------------------------
-BG, CARD, LINE, LINE2 = "#04060B", "#080D18", "#16203A", "#223157"
-TEXT, MUTED, DIM = "#E9EEFB", "#98A4BD", "#5F6C8A"
-BLUE, CYAN, ORANGE = "#4D9FFF", "#34E2E8", "#FF6B35"
+BG, CARD, LINE, LINE2 = "#050505", "#0B0B0B", "#242424", "#333333"
+TEXT, MUTED, DIM = "#F2F2F2", "#A0A0A0", "#737373"
+BLUE, CYAN, ORANGE = "#A8A8A8", "#E5E5E5", "#D0D0D0"
 SANS = "Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"
-LEVELS = ["#0D1526", "#143A6E", "#1F63B8", "#3B8BF2", "#9AD0FF"]
+LEVELS = ["#141414", "#303030", "#505050", "#747474", "#A8A8A8"]
 
 
 def fmt(v):
@@ -134,11 +134,11 @@ def render(counts, end, login):
     o = []
     defs = f"""
 <linearGradient id="gAcc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{BLUE}"/><stop offset="1" stop-color="{CYAN}"/></linearGradient>
-<linearGradient id="gBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7CC0FF"/><stop offset="1" stop-color="#2B6FD1"/></linearGradient>
-<linearGradient id="gBarDim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27508F"/><stop offset="1" stop-color="#162B52"/></linearGradient>
-<linearGradient id="gCard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1526"/><stop offset="1" stop-color="{CARD}"/></linearGradient>
+<linearGradient id="gBar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D6D6D6"/><stop offset="1" stop-color="#777777"/></linearGradient>
+<linearGradient id="gBarDim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#454545"/><stop offset="1" stop-color="#242424"/></linearGradient>
+<linearGradient id="gCard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111111"/><stop offset="1" stop-color="{CARD}"/></linearGradient>
 <filter id="glowS" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#2A3A63" opacity=".8"/></pattern>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#444444" opacity=".65"/></pattern>
 """
     o.append(f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="18" fill="url(#gCard)" stroke="{LINE}"/>')
     o.append(f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="17" fill="url(#dots)" opacity=".28"/>')
