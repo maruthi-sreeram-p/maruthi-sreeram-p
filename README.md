@@ -1,59 +1,138 @@
-# Maruthi Sreeram
+<p align="center">
+  <img src="./assets/hero.svg" alt="Maruthi Sreeram — Java backend developer" width="100%">
+  <img src="./assets/marquee.svg" alt="Distributed systems · Microservices · System design · Secure APIs · AI with guardrails" width="100%">
+</p>
 
-**Backend developer · Java and Spring Boot**
+<br>
 
-B.Tech Computer Science, class of 2027. I build backend systems with a focus on reliability, security, and clear design. I’m working toward a Software Development Engineer role.
+<p align="center"><img src="./assets/h-01.svg" alt="01 About" width="100%"></p>
 
-## Focus
+<p align="center">
+  <b>BUILDING THE SYSTEMS BEHIND THE SCREEN.</b><br>
+  Java and Spring Boot backend developer · B.Tech Computer Science, class of 2027<br>
+  Focused on reliable services, secure APIs, and understanding how systems fail.
+</p>
 
-Java · Spring Boot · Spring Security · PostgreSQL · MySQL · Kafka · Redis · Docker
+<p align="center"><img src="./assets/about.svg" alt="Profile highlights, engineering principles, and development loop" width="100%"></p>
 
-Currently learning distributed systems and system design.
+<br>
 
-## Selected work
+<p align="center"><img src="./assets/h-02.svg" alt="02 Tech stack" width="100%"></p>
 
-### CareerFlux
+<p align="center"><img src="./assets/stack.svg" alt="Java, Python, JavaScript, TypeScript, Spring Boot, Spring Security, Hibernate, FastAPI, JWT, MySQL, PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, Docker, Git, Linux, React, and Vite" width="100%"></p>
 
-A job discovery and matching platform. It gathers listings, processes resumes with optional AI assistance, and ranks opportunities with explainable strengths and gaps.
+<br>
 
-[Source](https://github.com/maruthi-sreeram-p/careerFlux) · [Architecture](https://github.com/maruthi-sreeram-p/careerFlux/blob/main/docs/architecture.md)
+<p align="center"><img src="./assets/h-03.svg" alt="03 Projects" width="100%"></p>
+
+<p align="center"><img src="./assets/proj-1.svg" alt="CareerFlux — job listings are collected and cleaned, resumes are processed with optional AI and human review, then jobs are ranked with clear strengths and gaps" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/maruthi-sreeram-p/careerFlux"><b>Source code</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/maruthi-sreeram-p/careerFlux/blob/main/docs/architecture.md">Architecture</a>
+</p>
 
 <details>
-<summary>Run locally</summary>
-
-Requires Java 21, Maven 3.9, and Node 20.
+<summary><b>Run CareerFlux</b> · Java 21 · Maven 3.9 · Node 20</summary>
 
 ```bash
 export CAREERFLUX_JWT_SECRET="$(openssl rand -base64 48)"
 cd backend && mvn spring-boot:run -Dspring-boot.run.profiles=dev,demo
 ```
 
-In a second terminal:
+In another terminal:
 
 ```bash
 cd frontend && npm install && npm run dev
 ```
 
+Run backend tests with `cd backend && mvn test`.
+
 </details>
 
-### Nexus AI
+<br>
 
-A role-based care management app with a Spring Boot API, JWT security, and an explain-only AI assistant.
+<p align="center"><img src="./assets/proj-2.svg" alt="Nexus AI — a role-aware care app with a React frontend, Spring Boot API, JWT security, and explain-only AI guardrails" width="100%"></p>
 
-[Source](https://github.com/maruthi-sreeram-p/medcare-nexus-ai)
+<p align="center"><a href="https://github.com/maruthi-sreeram-p/medcare-nexus-ai"><b>Source code</b></a></p>
 
-### MediCare Tracker
+<details>
+<summary><b>Run Nexus AI</b> · Java 21 · Node 20</summary>
 
-A medication tracker with a React client, Spring Boot and MySQL backend, and a separate FastAPI AI service. Dose status is determined by the server clock.
+```bash
+cd backend && mvn spring-boot:run
+```
 
-[Source](https://github.com/maruthi-sreeram-p/online-medication-and-prescription-tracker)
+In another terminal:
 
-### Debugging labs
+```bash
+cd frontend && npm install && npm run dev
+```
 
-Hands-on Java and Spring Boot exercises built around reproducing defects, testing a theory, and confirming the cause.
+API: `localhost:8088` · Swagger UI: `/swagger-ui.html`
 
-[Java Debugging Playground](https://github.com/maruthi-sreeram-p/java-debugging-playground) · [Spring Boot Debugging Laboratory](https://github.com/maruthi-sreeram-p/spring-boot-debugging-laboratory)
+</details>
 
-## Elsewhere
+<br>
 
-[Portfolio](https://maruthi-sreeram.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/maruthi-sreeram-b57680331/) · [LeetCode](https://leetcode.com/u/PMaruthisreeram/) · [Email](mailto:maruthisreeram864@gmail.com)
+<p align="center"><img src="./assets/proj-3.svg" alt="MediCare Tracker — medication tracking with React, Spring Boot, MySQL, and a separate FastAPI AI service" width="100%"></p>
+
+<p align="center"><a href="https://github.com/maruthi-sreeram-p/online-medication-and-prescription-tracker"><b>Source code</b></a></p>
+
+<details>
+<summary><b>Run MediCare Tracker</b> · MySQL required</summary>
+
+Start each service in its own terminal:
+
+```bash
+mvn spring-boot:run
+```
+
+```bash
+uvicorn main:app --reload --port 8000
+```
+
+```bash
+npm install && npm start
+```
+
+</details>
+
+<br>
+
+<p align="center"><img src="./assets/proj-4.svg" alt="Distributed key-value store using Raft: a leader replicates writes, a majority confirms them, and followers elect a new leader after a crash" width="100%"></p>
+
+<br>
+
+<p align="center"><img src="./assets/h-04.svg" alt="04 Activity" width="100%"></p>
+
+<p align="center"><img src="./assets/activity.svg" alt="GitHub contribution activity over the last 26 weeks, with streak and contribution summaries" width="100%"></p>
+
+<p align="center"><sub>Contribution activity refreshed automatically by GitHub Actions.</sub></p>
+
+<br>
+
+<p align="center"><img src="./assets/h-05.svg" alt="05 Debugging labs" width="100%"></p>
+
+<p align="center"><img src="./assets/labs.svg" alt="Debugging labs with planted defects in Java and Spring Boot projects; reproduce, investigate, and verify the fix" width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/maruthi-sreeram-p/java-debugging-playground"><b>Java Debugging Playground</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/maruthi-sreeram-p/spring-boot-debugging-laboratory"><b>Spring Boot Debugging Laboratory</b></a>
+</p>
+
+<br>
+
+<p align="center"><img src="./assets/h-06.svg" alt="06 Contact" width="100%"></p>
+
+<p align="center">
+  <a href="https://maruthi-sreeram.vercel.app/"><img src="./assets/pill-portfolio.svg" alt="Portfolio" width="156"></a>
+  <a href="https://www.linkedin.com/in/maruthi-sreeram-b57680331/"><img src="./assets/pill-linkedin.svg" alt="LinkedIn" width="156"></a>
+  <a href="https://leetcode.com/u/PMaruthisreeram/"><img src="./assets/pill-leetcode.svg" alt="LeetCode" width="156"></a>
+  <a href="https://github.com/maruthi-sreeram-p"><img src="./assets/pill-github.svg" alt="GitHub" width="156"></a>
+  <a href="mailto:maruthisreeram864@gmail.com"><img src="./assets/pill-email.svg" alt="Email" width="156"></a>
+</p>
+
+<p align="center"><img src="./assets/footer.svg" alt="Understand the system. Build it. Break it. Improve it." width="100%"></p>
