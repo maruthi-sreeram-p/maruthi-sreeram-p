@@ -1,6 +1,6 @@
 """Commit-activity SVG generator. Standard library only, so it can run inside a GitHub Action.
 
-    python gen_activity.py --login maruthi-sreeram-p --out assets/activity.svg
+    python gen_activity.py --login maruthi-sreeram-p --out assets/activity-mono.svg
     python gen_activity.py --json contrib.json --end 2026-10-11 --login maruthi-sreeram-p --out activity.svg   # offline
 """
 import argparse, datetime as dt, re, json, sys, time, urllib.error, urllib.request
@@ -238,13 +238,13 @@ def render(counts, end, login):
 def patch_streak(assets, streak, s_start):
     """Keep the streak number in hero.svg and about.svg in step with the heatmap."""
     import os
-    p = os.path.join(assets, "hero.svg")
+    p = os.path.join(assets, "hero-mono.svg")
     if os.path.exists(p):
         s = open(p).read()
         txt = f"{streak}-DAY COMMIT STREAK" if streak else "STREAK RESTARTING"
         s = re.sub(r">(\d+-DAY COMMIT STREAK|STREAK RESTARTING)</text>", ">" + txt + "</text>", s, count=1)
         open(p, "w").write(s)
-    p = os.path.join(assets, "about.svg")
+    p = os.path.join(assets, "about-mono.svg")
     if os.path.exists(p):
         s = open(p).read()
         g, _ = big_number(str(streak), 42, 481, 71, ORANGE, extra='filter="url(#glowS)"')
