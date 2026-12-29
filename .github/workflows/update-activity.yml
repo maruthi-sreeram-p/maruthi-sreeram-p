@@ -1,4 +1,4 @@
-# Keeps the commit heatmap (assets/activity-mono.svg) and the streak number in the hero and
+# Keeps the commit heatmap (assets/activity-dark.svg) and the streak number in the hero and
 # About cards current with no manual work. It reads the same public contribution calendar
 # that github.com shows on your profile, so it needs no token or secret.
 #
@@ -32,7 +32,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Rebuild activity.svg and sync the streak
-        run: python scripts/gen_activity.py --login maruthi-sreeram-p --out assets/activity-mono.svg --assets assets
+        run: python scripts/gen_activity.py --login maruthi-sreeram-p --out assets/activity-dark.svg --assets assets
       - name: Commit only if something changed
         run: |
           if git diff --quiet; then
@@ -41,7 +41,7 @@ jobs:
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/activity-mono.svg assets/hero-mono.svg assets/about-mono.svg
+          git add assets/activity-dark.svg assets/hero-dark.svg assets/about-dark.svg
           git commit -m "chore: refresh commit activity"
           git pull --rebase origin main
           git push
