@@ -208,11 +208,13 @@
 <rect x="837.5" y="127" width="17" height="17" rx="4" fill="#303030" stroke="#D0D0D0" stroke-opacity=".5" stroke-width="1.1"><animate attributeName="stroke-opacity" values=".5;1;.5;.5" keyTimes="0;0.4;0.44;1" dur="9s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1.1;2.2;1.1;1.1" keyTimes="0;0.4;0.44;1" dur="9s" repeatCount="indefinite"/></rect>
 <rect x="837.5" y="148.5" width="17" height="17" rx="4" fill="#A8A8A8" stroke="#D0D0D0" stroke-opacity=".5" stroke-width="1.1"><animate attributeName="stroke-opacity" values=".5;1;.5;.5" keyTimes="0;0.52;0.56;1" dur="9s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1.1;2.2;1.1;1.1" keyTimes="0;0.52;0.56;1" dur="9s" repeatCount="indefinite"/></rect>
 <rect x="837.5" y="170" width="17" height="17" rx="4" fill="#A8A8A8" stroke="#D0D0D0" stroke-opacity=".5" stroke-width="1.1"><animate attributeName="stroke-opacity" values=".5;1;.5;.5" keyTimes="0;0.64;0.68;1" dur="9s" repeatCount="indefinite"/><animate attributeName="stroke-width" values="1.1;2.2;1.1;1.1" keyTimes="0;0.64;0.68;1" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="837.5" y="191.5" width="17" height="17" rx="4" fill="#141414"/>
 <text x="364.5" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="start">Aug</text>
 <text x="472" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="start">Sep</text>
 <text x="558" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="start">Oct</text>
 <text x="665.5" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="start">Nov</text>
 <text x="751.5" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="start">Dec</text>
+<text x="837.5" y="72" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="start">Jan</text>
 <text x="290" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#737373" text-anchor="end">Mon</text>
 <text x="290" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#737373" text-anchor="end">Wed</text>
 <text x="290" y="204" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="500" fill="#737373" text-anchor="end">Fri</text>
@@ -227,30 +229,30 @@
 <text x="735.5" y="250.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#737373" text-anchor="end">less</text>
 <text x="300" y="282" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#737373" text-anchor="start" letter-spacing="1.6">COMMITS PER MONTH</text>
 <rect x="314.06" y="338" width="34" height="2" rx="4" fill="url(#gBarDim)"/>
-<text x="331.06" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">3</text>
-<text x="331.06" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Apr</text>
+<text x="331.06" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">2</text>
+<text x="331.06" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">May</text>
 <rect x="376.17" y="338" width="34" height="2" rx="4" fill="url(#gBarDim)"/>
-<text x="393.17" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">2</text>
-<text x="393.17" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">May</text>
-<rect x="438.28" y="338" width="34" height="2" rx="4" fill="url(#gBarDim)"/>
-<text x="455.28" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">5</text>
-<text x="455.28" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Jun</text>
-<rect x="500.39" y="337.97" width="34" height="2.03" rx="4" fill="url(#gBarDim)"/>
-<text x="517.39" y="331.97" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">6</text>
-<text x="517.39" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Jul</text>
-<rect x="562.5" y="330.51" width="34" height="9.49" rx="4" fill="url(#gBarDim)"/>
-<text x="579.5" y="324.51" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">28</text>
-<text x="579.5" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Aug</text>
-<rect x="624.61" y="312.88" width="34" height="27.12" rx="4" fill="url(#gBarDim)"/>
-<text x="641.61" y="306.88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">80</text>
-<text x="641.61" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Sep</text>
-<rect x="686.72" y="317.63" width="34" height="22.37" rx="4" fill="url(#gBarDim)"/>
-<text x="703.72" y="311.63" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">66</text>
-<text x="703.72" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Oct</text>
-<rect x="748.83" y="318.98" width="34" height="21.02" rx="4" fill="url(#gBarDim)"/>
-<text x="765.83" y="312.98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">62</text>
-<text x="765.83" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Nov</text>
-<rect x="810.94" y="300" width="34" height="40" rx="4" fill="url(#gBar)"/>
-<text x="827.94" y="294" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#F2F2F2" text-anchor="middle">118</text>
-<text x="827.94" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Dec</text>
+<text x="393.17" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">5</text>
+<text x="393.17" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Jun</text>
+<rect x="438.28" y="337.97" width="34" height="2.03" rx="4" fill="url(#gBarDim)"/>
+<text x="455.28" y="331.97" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">6</text>
+<text x="455.28" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Jul</text>
+<rect x="500.39" y="330.51" width="34" height="9.49" rx="4" fill="url(#gBarDim)"/>
+<text x="517.39" y="324.51" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">28</text>
+<text x="517.39" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Aug</text>
+<rect x="562.5" y="312.88" width="34" height="27.12" rx="4" fill="url(#gBarDim)"/>
+<text x="579.5" y="306.88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">80</text>
+<text x="579.5" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Sep</text>
+<rect x="624.61" y="317.63" width="34" height="22.37" rx="4" fill="url(#gBarDim)"/>
+<text x="641.61" y="311.63" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">66</text>
+<text x="641.61" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Oct</text>
+<rect x="686.72" y="318.98" width="34" height="21.02" rx="4" fill="url(#gBarDim)"/>
+<text x="703.72" y="312.98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">62</text>
+<text x="703.72" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Nov</text>
+<rect x="748.83" y="300" width="34" height="40" rx="4" fill="url(#gBar)"/>
+<text x="765.83" y="294" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#F2F2F2" text-anchor="middle">118</text>
+<text x="765.83" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Dec</text>
+<rect x="810.94" y="338" width="34" height="2" rx="4" fill="url(#gBarDim)"/>
+<text x="827.94" y="332" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="500" fill="#A0A0A0" text-anchor="middle">0</text>
+<text x="827.94" y="356" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="500" fill="#737373" text-anchor="middle">Jan</text>
 </svg>
